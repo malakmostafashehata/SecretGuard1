@@ -1,0 +1,7 @@
+95% bootstrap CI of F1 on the full test set (1000 resamples):
+  Naive Bayes    F1 = 0.588  [0.576, 0.601]
+  Decision Tree  F1 = 0.809  [0.799, 0.819]
+  Random Forest  F1 = 0.813  [0.802, 0.822]
+
+Random Forest - Decision Tree, F1 difference CI: [-0.0055, 0.0117]
+McNemar (exact): RF right & DT wrong = 526, DT right & RF wrong = 520, p = 0.877

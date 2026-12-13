@@ -1,0 +1,4 @@
+Model,CV_F1_train,Accuracy,Precision,Recall,F1,Best_params
+Naive Bayes,0.6546179503520575,0.7272727272727273,0.6179775280898876,0.7971014492753623,0.6962025316455697,"{""clf__var_smoothing"": 0.1}"
+Decision Tree,0.8582995580476279,0.8892045454545454,0.8778625954198473,0.8333333333333334,0.8550185873605948,"{""criterion"": ""gini"", ""max_depth"": 15, ""min_samples_leaf"": 1, ""min_samples_split"": 2}"
+Random Forest,0.87960746522413,0.9090909090909091,0.9274193548387096,0.8333333333333334,0.8778625954198473,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2, ""n_estimators"": 200}"

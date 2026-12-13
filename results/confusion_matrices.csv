@@ -1,0 +1,5 @@
+,Naive Bayes,Decision Tree,Random Forest
+TN,4786,6352,6309
+FP,2390,824,867
+FN,878,470,421
+TP,2335,2743,2792
